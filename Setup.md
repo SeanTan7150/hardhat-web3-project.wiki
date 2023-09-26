@@ -22,4 +22,4 @@ yarn add --dev ethereum-waffle @nomiclabs/hardhat-waffle chai ethers @nomiclabs/
 ```shell
 yarn hardhat
 ```
-Select **__Create a JavaScript project__**
+Select _**Create a JavaScript project**_
