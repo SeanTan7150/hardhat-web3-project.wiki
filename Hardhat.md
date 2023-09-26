@@ -19,3 +19,14 @@ or
 yarn hardhat test --parallel
 ```
 Verify smart contracts before deployment
+
+### Measure code coverage
+```shell
+yarn hardhat coverage
+```
+Get code coverage report
+
+### Gas report
+```shell
+REPORT_GAS=true yarn hardhat test
+```
