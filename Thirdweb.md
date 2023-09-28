@@ -17,3 +17,8 @@ npx thirdweb@latest create --contract
 ```shell
 npm run deploy
 ```
+
+### Build for production
+```shell
+npm run build
+```
